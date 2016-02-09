@@ -1,0 +1,1 @@
+![](http://femininisrael.com/wp-content/uploads/2015/06/crise-cardiaque.jpg)
